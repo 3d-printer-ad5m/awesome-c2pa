@@ -194,6 +194,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 
 ### Articles & Blogs
 
+- [AI Label Test: which networks keep Content Credentials](https://www.ailabeltest.com/guides/social-network-ai-label-rules/) - Table of 12 social networks showing whether each one reads C2PA and what is left of the manifest after upload, with a quoted and dated source for every entry
 - [C2PA Official Website](https://c2pa.org) - News, updates, and technical resources
 - [Adobe Content Authenticity Blog](https://blog.adobe.com/en/topics/content-authenticity) - Industry insights and use cases
 - [Understanding C2PA Manifests](https://opensource.contentauthenticity.org/docs/manifest) - Technical deep dive
